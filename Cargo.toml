@@ -12,7 +12,7 @@ readme = "README.md"
 argon2 = { version = "0.6.0", default-features = false, features = ["alloc", "zeroize"] }
 chacha20poly1305 = { version = "0.11.0", features = ["zeroize"] }
 getrandom = "0.4.3"
-rpassword = "7.5.4"
+rpassword = "8.0.0"
 zeroize = "1.9.1"
 
 [profile.release]
